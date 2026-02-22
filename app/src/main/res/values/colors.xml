@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="orange">#f69724</color>
+    <color name="cream">#efdec9</color>
+    <color name="lightCream">#ded9d1</color>
+    <color name="grey">#8d8d8d</color>
+    <color name="lightGrey">#f6f6f6</color>
+    <color name="brown">#7e4616</color>
+    <color name="darkBrown">#220c01</color>
+
+    <!-- RGB Transparent Lights -->
+    <color name="rgb_red_light">#80FF0000</color>
+    <color name="rgb_green_light">#8000FF00</color>
+    <color name="rgb_blue_light">#800000FF</color>
+    <color name="rgb_cyan_light">#8000FFFF</color>
+    <color name="rgb_magenta_light">#80FF00FF</color>
+    <color name="rgb_yellow_light">#80FFFF00</color>
+</resources>

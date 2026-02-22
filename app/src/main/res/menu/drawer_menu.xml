@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/btn_1"
+            android:title="Home" />
+        <item
+            android:id="@+id/nav_veg"
+            android:icon="@drawable/btn_3"
+            android:title="Vegetarian" />
+        <item
+            android:id="@+id/nav_non_veg"
+            android:icon="@drawable/btn_3"
+            android:title="Non-Vegetarian" />
+        <item
+            android:id="@+id/nav_soup"
+            android:icon="@drawable/btn_3"
+            android:title="Soup" />
+        <item
+            android:id="@+id/nav_coffee"
+            android:icon="@drawable/btn_1"
+            android:title="Coffee" />
+        <item
+            android:id="@+id/nav_chai"
+            android:icon="@drawable/btn_1"
+            android:title="Chai" />
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@drawable/boy"
+            android:title="Profile" />
+    </group>
+</menu>

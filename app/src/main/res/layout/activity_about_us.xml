@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/lightCream">
+
+    <ImageView
+        android:id="@+id/backBtn"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/white_bg"
+        android:padding="10dp"
+        android:src="@drawable/back"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="About Us"
+        android:textColor="@color/darkBrown"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/backBtn"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/backBtn" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/backBtn">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <ImageView
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:src="@drawable/splash_pic"
+                android:scaleType="centerCrop"
+                android:clipToOutline="true"
+                android:background="@drawable/brown_full_corner_bg"
+                android:padding="2dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="Cofee Shop App"
+                android:textColor="@color/darkBrown"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Version 1.0.0"
+                android:textColor="@color/grey"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:lineSpacingExtra="6dp"
+                android:text="Welcome to Cofee Shop, your premium destination for the finest brews. This application is developed for educational purposes to demonstrate modern Android development practices.\n\nDeveloped with ❤️ by Krishna Patil Rajput."
+                android:textAlignment="center"
+                android:textColor="@color/darkBrown"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:text="Connect with Developer"
+                android:textColor="@color/brown"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:columnCount="2"
+                android:alignmentMode="alignMargins"
+                android:columnOrderPreserved="false"
+                android:useDefaultMargins="true">
+
+                <TextView
+                    android:id="@+id/githubBtn"
+                    android:layout_width="0dp"
+                    android:layout_height="45dp"
+                    android:layout_columnWeight="1"
+                    android:background="@drawable/white_bg"
+                    android:gravity="center"
+                    android:text="GitHub"
+                    android:textColor="@color/darkBrown"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/youtubeBtn"
+                    android:layout_width="0dp"
+                    android:layout_height="45dp"
+                    android:layout_columnWeight="1"
+                    android:background="@drawable/white_bg"
+                    android:gravity="center"
+                    android:text="YouTube"
+                    android:textColor="@color/darkBrown"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/linkedinBtn"
+                    android:layout_width="0dp"
+                    android:layout_height="45dp"
+                    android:layout_columnWeight="1"
+                    android:background="@drawable/white_bg"
+                    android:gravity="center"
+                    android:text="LinkedIn"
+                    android:textColor="@color/darkBrown"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/linktreeBtn"
+                    android:layout_width="0dp"
+                    android:layout_height="45dp"
+                    android:layout_columnWeight="1"
+                    android:background="@drawable/white_bg"
+                    android:gravity="center"
+                    android:text="Linktree"
+                    android:textColor="@color/darkBrown"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/instagramBtn"
+                    android:layout_width="0dp"
+                    android:layout_height="45dp"
+                    android:layout_columnWeight="1"
+                    android:background="@drawable/white_bg"
+                    android:gravity="center"
+                    android:text="Instagram"
+                    android:textColor="@color/darkBrown"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/bloggerBtn"
+                    android:layout_width="0dp"
+                    android:layout_height="45dp"
+                    android:layout_columnWeight="1"
+                    android:background="@drawable/white_bg"
+                    android:gravity="center"
+                    android:text="Blogger"
+                    android:textColor="@color/darkBrown"
+                    android:textStyle="bold" />
+
+            </GridLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="100dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
